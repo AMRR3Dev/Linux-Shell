@@ -3,10 +3,16 @@
 comando para saber en que rama estoy
 git branch
 
+comando para crear una rama nueva
+git branch nombre
+
+para agregar una nueva rama 
+git checkout 
+
 comando para cambiar de rama
 git switch nombre-rama
 
-comando para agregar 
+comando para agregar archivos
 git add nombre
 
 comando para saber el status
@@ -21,5 +27,6 @@ git push
 comando para descargar con URL:
 curl -O URL
 
-
+tomar commits especificos a la rama en la que estas
+git cherrypick
 
