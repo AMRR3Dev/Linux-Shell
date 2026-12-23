@@ -1,101 +1,101 @@
-comando para limpiar terminal
+Comando para limpiar terminal
 clear
 
-conectarse al servidor de forma remota
+Conectarse al servidor de forma remota
 ssh usuario@ipServidor
 
-comando mostrar la ruta actual
+Comando mostrar la ruta actual
 pwd 
 
-comandos para listar archivos de una carpeta
+Comandos para listar archivos de una carpeta
 ls -lrth
 
-comando para cambiar de directorio 
+Comando para cambiar de directorio 
 cd 
 
-comando para mostrar todo el archivo 
+Comando para mostrar todo el archivo 
 cat 
 
-comando para mostrar el archivo por paginas 
+Comando para mostrar el archivo por páginas 
 less 
 
-comando para mostrar las 10 ultimas lineas del archivo 
+Comando para mostrar las 10 ultimas lineas del archivo 
 tail 
-para revisar n numero de lineas
+Para revisar n numero de lineas
 -n
-para seguir en tiempo real 
+Para seguir en tiempo real 
 -f
 
-comando para buscar dentro del archivo coincidencias 
+Comando para buscar dentro del archivo coincidencias 
 grep palabra archivo.txt
 ignorar caso 
 -i 
-mostrar numero de linea
+Mostrar número de linea
 -n 
-mostrar lineas que no coincidan
+Mostrar líneas que no coincidan
 -v
 
-para combinar comandos | pipes
+Para combinar comandos | pipes
 
-permite ejecutar comandos con privilegios administrativos sin iniciar sesión como root
+Permite ejecutar comandos con privilegios administrativos sin iniciar sesión como root
 sudo
 
-instala las actualizaciones disponibles para los paquetes ya instalados 
+Instala las actualizaciones disponibles para los paquetes ya instalados 
 apt upgrade 
 
 Actualiza la lista de paquetes disponibles desde los repositorios, nos instala nada, solo descarga informacion nueva sobre versiones y dependencias 
 apt update
 
-comando para revisar el status de los procesos 
+Comando para revisar el status de los procesos 
 ps 
-formato completo 
+Formato completo 
 -f
-muestra todos los procesos 
+Muestra todos los procesos 
 -e
-muestra todos los procesosos de todos los usuarios 
+Muestra todos los procesosos de todos los usuarios 
 -a
 
-comando para actualizar continuamente en tiempo real 
+Comando para actualizar continuamente en tiempo real 
 top 
-solo procesos para un usuario 
+Solo procesos para un usuario 
 -u
-actualizar cada n segundos 
+Actualizar cada n segundos 
 -d n
 
-comando para terminar un proceso 
+Comando para terminar un proceso 
 kill 
 
-comando para copiar 
+Comando para copiar 
 cp
-copiar directorios recursivamente 
+Copiar directorios recursivamente 
 -r
-conserva permisos, propietarios y fechas de modificacion
+Conserva permisos, propietarios y fechas de modificacion
 -p
 
-comando para mover 
+Comando para mover 
 mv
-pregunta antes de sobrescribir
+Pregunta antes de sobrescribir
 -i
-fuerza la sobrescritura sin preguntar 
+Fuerza la sobrescritura sin preguntar 
 -f
 
-comando para borrar archivos o directorios 
+Comando para borrar archivos o directorios 
 rm
-elimina directorios recursivamente 
+Elimina directorios recursivamente 
 -r
-pregunta antes de eliminar 
+Pregunta antes de eliminar 
 -i
-fuerza la eliminacion sin confirmar
+Fuerza la eliminacion sin confirmar
 -f 
-elimina un directorio vacio 
+Elimina un directorio vacío 
 -d
 
-comando para crear directorios 
+Comando para crear directorios 
 mkdir 
-para creear estructuras anidadas sin errores 
+Para creear estructuras anidadas sin errores 
 -p
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-herramineta para programacion del sistema que permite ejecutar comandos o scripts automaticamente en momentos especificos (minutos, hora, días del mes, mes, día de la semana)
+Herramineta para programacion del sistema que permite ejecutar comandos o scripts automaticamente en momentos especificos (minutos, hora, días del mes, mes, día de la semana)
 
 * * * * * CMD
 | | | | días de la semana
@@ -105,24 +105,24 @@ herramineta para programacion del sistema que permite ejecutar comandos o script
 minutos
 
 
-edita el crontab
+Edita el crontab
 -e
-enlista las entradas actuales
+Enlista las entradas actuales
 -l
-elimina el cron
+Elimina el cron
 -r
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-permite cambiar los permisos de archivos y directorios, quien puede leer, escribir o ejecutar.
+Permite cambiar los permisos de archivos y directorios, quien puede leer, escribir o ejecutar.
 
-tres categorias de usuarios 
-owner - propietario 
-group - grupo
-others - otros 
+Tres categorias de usuarios 
+Owner - Propietario 
+Group - Grupo
+Others - Otros 
 
 rwx
->>> leer - read: permite leer el archivo o listar el contenido del directorio 
->>> escribir - write: permite modificar el archivo o crear/ eliminar archivos en un directorio
->>> ejecutar - execute: permite ejecutar un archivo o acceder a un directorio
+>>> Leer - read: Permite leer el archivo o listar el contenido del directorio 
+>>> Escribir - write: Permite modificar el archivo o crear/ eliminar archivos en un directorio
+>>> Ejecutar - execute: Permite ejecutar un archivo o acceder a un directorio
 
 0 = --- = sin acceso
 1 = --x = ejecución
@@ -133,11 +133,10 @@ rwx
 6 = rw- = lectura y escritura
 7 = rwx = lectura, escritura y ejecución
    
-
-tipos de archivo
-| propietario 
-|  |   grupo
-|  |   |   otros usuarios
+Tipos de archivo
+| Propietario 
+|  |  Grupo
+|  |   |  Otros usuarios
 |  |   |   |
-d rwx r-x r-x
+d rwx r-x r-x 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
