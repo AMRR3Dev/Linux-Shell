@@ -1,10 +1,13 @@
 Comando para limpiar terminal
 clear
 
+Comando para ver el historial de comandos en la terminal
+history
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Conectarse al servidor de forma remota
 ssh usuario@ipServidor
 
-Comando mostrar la ruta actual
+Comando para mostrar la ruta actual
 pwd 
 
 Comandos para listar archivos de una carpeta
@@ -12,7 +15,7 @@ ls -lrth
 
 Comando para cambiar de directorio 
 cd 
-
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Comando para mostrar todo el archivo 
 cat 
 
@@ -25,7 +28,7 @@ Para revisar n numero de lineas
 -n
 Para seguir en tiempo real 
 -f
-
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Comando para buscar dentro del archivo coincidencias 
 grep palabra archivo.txt
 ignorar caso 
@@ -36,7 +39,7 @@ Mostrar líneas que no coincidan
 -v
 
 Para combinar comandos | pipes
-
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Permite ejecutar comandos con privilegios administrativos sin iniciar sesión como root
 sudo
 
@@ -45,7 +48,7 @@ apt upgrade
 
 Actualiza la lista de paquetes disponibles desde los repositorios, nos instala nada, solo descarga informacion nueva sobre versiones y dependencias 
 apt update
-
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Comando para revisar el status de los procesos 
 ps 
 Formato completo 
@@ -64,7 +67,7 @@ Actualizar cada n segundos
 
 Comando para terminar un proceso 
 kill 
-
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Comando para copiar 
 cp
 Copiar directorios recursivamente 
