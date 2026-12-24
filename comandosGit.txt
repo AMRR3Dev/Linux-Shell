@@ -3,9 +3,10 @@
 Comando para saber en que ramas hay 
 git branch
 * En que rama estoy
-
-Comando para crear una rama nueva
-git branch <nombreNuevaRama>
+Para crear una rama nueva
+<nombreNuevaRama>
+Para borrar una rama
+-d <nombreNuevaRama>
 
 Para cambiar, y otras cosas 
 git checkout 
