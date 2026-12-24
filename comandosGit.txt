@@ -1,0 +1,55 @@
+>>>> Comandos git <<<<
+
+Comando para saber en que ramas hay 
+git branch
+* En que rama estoy
+
+Comando para crear una rama nueva
+git branch <nombreNuevaRama>
+
+Para cambiar, y otras cosas 
+git checkout 
+
+Comando para cambiar de rama
+git switch <nombreRama>
+
+Comando para agregar archivos
+git add <nombreArchivo>
+
+Comando para saber el status
+git status
+
+Comando para preparar lo que se va a sabir y su comentario
+git commit -m ""
+
+Comando para terminar de subir
+git push
+
+Comando para descargar con URL:
+curl -O URL
+
+Tomar commits especificos a la rama en la que estas
+git cherrypick
+
+Comando para ver los commits que se han hecho
+git log 
+Para n numero de commits
+- n 
+
+Comando para guardar temporalmente cambios no confirmados 
+git stash
+Se usa para ver todas las reservas gurdadas
+list
+Para ver un resumen de los archivos modificados y el numero de incerciones y eliminaciones para cada archivo
+show
+Se eliminan los cambios de este y se vuelven a aplicar en el código en el que se esta trabajando 
+pop
+
+Se crea un archivo para ignorar ubicaciones de archivos y dependencias
+.gitignore
+
+
+
+
+
+
